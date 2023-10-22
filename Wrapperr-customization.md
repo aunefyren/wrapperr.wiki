@@ -2,9 +2,10 @@ Last revision: v3.1.4
 
 # Custom string variables
 
-These are variables to be used within text, which are later replaced when the page is loaded. This is done at `Wrapperr customization`.
+These are variables to be used within text, which are later replaced when the page is loaded. This is done at `Wrapperr customization` within the admin panel.
 
 Example: "Hey {user}!"
+
 Result: "Hey Benny!"
 
 ## Works everywhere
