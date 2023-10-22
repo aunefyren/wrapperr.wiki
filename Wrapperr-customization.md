@@ -1,3 +1,5 @@
+Last revision: v3.1.4
+
 # Custom strings
 
 These are variables to be used within text, which are later replaced when the page is loaded. This is done at `Wrapperr customization`.
@@ -21,7 +23,22 @@ Result: "Hey Benny!"
 ## Specific
 | Location | String | Replacement|
 |:-:|:-:|--:|
-| Movies subtitle | {} | |
-| Movies subtitle | {} | |
-| Movies subtitle | {} | |
-| Movies subtitle | {} | |
+| Movies subtitle | {movie_count} | |
+| Movie completion title | {movie_finish_percent} | |
+| Movies average completion title | {movie_finish_percent} | |
+| Movie paused title | {movie_title} | |
+| Movie paused subtitle | {pause_duration} | |
+| One movie paused subtitle | {pause_duration} | |
+| Movie oldest title | {movie_title} | |
+| Movie spent title | {movie_sum_duration} | |
+| Shows subtitle | {show_count} | |
+| Shows title for top episode | {show_episode} | |
+| Shows title for top episode | {show_title} | |
+| Shows subtitle for top episode | {episode_play_sum} | |
+| Shows subtitle for top episode | {episode_duration_sum} | |
+| Shows title buddy section | {top_show_title} | |
+| Shows title buddy section | {buddy_username} | |
+| Shows subtitle buddy section | {buddy_duration_sum} | |
+| Shows subtitle buddy section | {top_show_title} | |
+| Shows title buddy section (none) | {top_show_title} | |
+| Show spent title | {show_sum_duration} | |
