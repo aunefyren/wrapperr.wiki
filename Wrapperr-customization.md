@@ -1,6 +1,6 @@
 Last revision: v3.1.4
 
-# Custom strings
+# Custom string variables
 
 These are variables to be used within text, which are later replaced when the page is loaded. This is done at `Wrapperr customization`.
 
@@ -8,6 +8,9 @@ Example: "Hey {user}!"
 Result: "Hey Benny!"
 
 ## Works everywhere
+
+These string variables work within every box
+
 | String | Replacement|
 |:-:|--:|
 | {track_count} | The amount of tracks listened to by the user. |
@@ -21,6 +24,9 @@ Result: "Hey Benny!"
 | {current_date} | The date when the page was generated. |
 
 ## Specific
+
+These string variables only work within the box listed in the left.
+
 | Location | String | Replacement|
 |:-:|:-:|--:|
 | Movies subtitle | {movie_count} | |
