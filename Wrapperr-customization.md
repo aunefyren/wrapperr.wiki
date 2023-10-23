@@ -28,6 +28,7 @@ These string variables work within every box
 
 These string variables only work within the box listed in the left.
 
+### Movies
 | Location | String | Replacement|
 |:-:|:-:|--:|
 | Movies subtitle | {movie_count} | |
@@ -38,6 +39,10 @@ These string variables only work within the box listed in the left.
 | One movie paused subtitle | {pause_duration} | |
 | Movie oldest title | {movie_title} | |
 | Movie spent title | {movie_sum_duration} | |
+
+### Shows
+| Location | String | Replacement|
+|:-:|:-:|--:|
 | Shows subtitle | {show_count} | |
 | Shows title for top episode | {show_episode} | |
 | Shows title for top episode | {show_title} | |
@@ -49,3 +54,14 @@ These string variables only work within the box listed in the left.
 | Shows subtitle buddy section | {top_show_title} | |
 | Shows title buddy section (none) | {top_show_title} | |
 | Show spent title | {show_sum_duration} | |
+
+
+### Music
+| Location | String | Replacement|
+|:-:|:-:|--:|
+| Music subtitle | {track_count} | |
+| Music subtitle | {track_count} | |
+| Music subtitle | {track_count} | |
+| Music subtitle | {track_count} | |
+| Music subtitle | {track_count} | |
+| Music subtitle | {track_count} | |
