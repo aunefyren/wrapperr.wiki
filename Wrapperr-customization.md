@@ -31,37 +31,45 @@ These string variables only work within the box listed in the left.
 ### Movies
 | Location | String | Replacement|
 |:-:|:-:|--:|
-| Movies subtitle | {movie_count} | |
-| Movie completion title | {movie_finish_percent} | |
-| Movies average completion title | {movie_finish_percent} | |
-| Movie paused title | {movie_title} | |
-| Movie paused subtitle | {pause_duration} | |
-| One movie paused subtitle | {pause_duration} | |
-| Movie oldest title | {movie_title} | |
-| Movie spent title | {movie_sum_duration} | |
+| Movies subtitle | {movie_count} | Integer of movies watched |
+| Movie completion title | {movie_finish_percent} | One movie completion in percentage |
+| Movies average completion title | {movie_finish_percent} | Average movie completion in percentage |
+| Movie paused title | {movie_title} | Title of the most paused movie |
+| Movie paused subtitle | {pause_duration} | Dynamic time string of pause duration |
+| One movie paused subtitle | {pause_duration} | Dynamic time string of pause duration |
+| Movie oldest title | {movie_title} | Title of the oldest movie |
+| Movie spent title | {movie_sum_duration} | Dynamic time string of time spent watching movies |
 
 ### Shows
 | Location | String | Replacement|
 |:-:|:-:|--:|
-| Shows subtitle | {show_count} | |
-| Shows title for top episode | {show_episode} | |
-| Shows title for top episode | {show_title} | |
-| Shows subtitle for top episode | {episode_play_sum} | |
-| Shows subtitle for top episode | {episode_duration_sum} | |
-| Shows title buddy section | {top_show_title} | |
-| Shows title buddy section | {buddy_username} | |
-| Shows subtitle buddy section | {buddy_duration_sum} | |
-| Shows subtitle buddy section | {top_show_title} | |
-| Shows title buddy section (none) | {top_show_title} | |
-| Show spent title | {show_sum_duration} | |
+| Shows subtitle | {show_count} | Integer of shows watched |
+| Shows title for top episode | {show_episode} | Title of the most seen episode |
+| Shows title for top episode | {show_title} | Title of the most seen show |
+| Shows subtitle for top episode | {episode_play_sum} | Sum of plays given to top episode |
+| Shows subtitle for top episode | {episode_duration_sum} | Dynamic time string of time spent watching top episode |
+| Shows title buddy section | {top_show_title} | Title of the shared top show |
+| Shows title buddy section | {buddy_username} | Name of the top show buddy |
+| Shows subtitle buddy section | {buddy_duration_sum} | Dynamic time string of time spent watching shared show |
+| Shows subtitle buddy section | {top_show_title} | Title of the shared top show |
+| Shows title buddy section (none) | {top_show_title} | Title of the users top show |
+| Show spent title | {show_sum_duration} | Dynamic time string of time spent watching shows |
 
 
 ### Music
 | Location | String | Replacement|
 |:-:|:-:|--:|
-| Music subtitle | {track_count} | |
-| Music subtitle | {track_count} | |
-| Music subtitle | {track_count} | |
-| Music subtitle | {track_count} | |
-| Music subtitle | {track_count} | |
-| Music subtitle | {track_count} | |
+| Music subtitle | {track_count} | Integer of tracks listened to |
+| Music title for oldest album | {album_title} | Title of the oldest album listened to |
+| Music title for oldest album | {album_artist} | Artist of the oldest album listened to |
+| Music subtitle | {music_sum_duration} | Dynamic time string of time spent listening to music |
+| Music spent subtitle | {music_sum_minutes} | Minute string of time spent listening to music |
+
+
+### Server-wide
+| Location | String | Replacement|
+|:-:|:-:|--:|
+| Server-wide movie duration | {movie_duration_sum} | Dynamic time string of time spent watching movies across the server |
+| Server-wide show duration | {show_duration_sum} | Dynamic time string of time spent watching shows across the server |
+| Server-wide music duration | {music_duration_sum} | Dynamic time string of time spent listening to music across the server |
+| Server-wide content duration | {all_duration_sum} | Dynamic time string of time spent consuming media across the server |
