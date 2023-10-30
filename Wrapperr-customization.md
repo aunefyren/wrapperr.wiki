@@ -1,4 +1,4 @@
-Last revision: v3.1.4
+Last revision: v3.2.0
 
 # Custom string variables
 
@@ -18,6 +18,7 @@ These string variables work within every box
 | {movie_count} | The amount of movies seen by the user. |
 | {show_count} | The amount of shows seen by the user. |
 | {user} | The name of the user. |
+| {username} | The username of the user. |
 | {user_id} | The Plex User ID of the user. |
 | {wrapperr_version} | The current Wrapperr version. |
 | {application_name} | The current Wrapperr application name. |
