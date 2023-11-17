@@ -1,6 +1,6 @@
 Hosting Wrapperr using Docker is probably the easiest option.
 
-Docker sets up the environment, but I recommend reading the start of the 'Essential configuration options' section for an explanation of the functionality/admin page! 
+Docker sets up the environment, but afterward I recommend reading the start of the '[Essential configuration options](https://github.com/aunefyren/wrapperr#essential-configuration-options)' section for an explanation of the Wrapperr functionality/admin page! 
 
 Docker images are pre-built, but you might want to change the Dockerfile. The pre-configured Dockerfile is in the docker folder of this repo. It's a really simple configuration, so modify it as preferred and then build it. If you just want to launch the [pre-built image](https://github.com/aunefyren/wrapperr/pkgs/container/wrapperr) of Wrapperr, simply execute this docker command, pulling the image from Docker Hub and exposing it on port ```8282```:
 
