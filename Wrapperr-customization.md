@@ -1,4 +1,4 @@
-Last revision: v3.2.0
+Last revision: v3.3.0
 
 # Custom string variables
 
@@ -40,6 +40,9 @@ These string variables only work within the box listed in the left.
 | One movie paused subtitle | {pause_duration} | Dynamic time string of pause duration |
 | Movie oldest title | {movie_title} | Title of the oldest movie |
 | Movie spent title | {movie_sum_duration} | Dynamic time string of time spent watching movies |
+| Movie viewing age titles | {age} | Estimated viewing age based on the user's movies |
+| Movie viewing age subtitle | {birth_decade} | Estimated birth decade based on the user's movies |
+| Movie viewing age titles/subtitles (recent & ancient) | {peak_year} | The user's nostalgia peak year for movies |
 
 ### Shows
 | Location | String | Replacement|
@@ -55,6 +58,9 @@ These string variables only work within the box listed in the left.
 | Shows subtitle buddy section | {top_show_title} | Title of the shared top show |
 | Shows title buddy section (none) | {top_show_title} | Title of the users top show |
 | Show spent title | {show_sum_duration} | Dynamic time string of time spent watching shows |
+| Show viewing age titles | {age} | Estimated viewing age based on the user's shows |
+| Show viewing age subtitle | {birth_decade} | Estimated birth decade based on the user's shows |
+| Show viewing age titles/subtitles (recent & ancient) | {peak_year} | The user's nostalgia peak year for shows |
 
 
 ### Music
